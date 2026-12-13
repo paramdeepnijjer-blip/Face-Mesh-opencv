@@ -1,6 +1,8 @@
 # Face Mesh Module 🎭
 
-Advanced facial landmark detection tracking 468 points in real-time using MediaPipe Face Mesh.
+Design notes for facial landmark detection using MediaPipe Face Mesh.
+
+**Publication status:** This repository currently contains documentation and a license only. The source module and dependencies described below are not published; commands and examples are illustrative, not runnable from this checkout.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.5+-green.svg)
@@ -14,7 +16,7 @@ Face Mesh Module provides detailed facial landmark detection with 468 3D points 
 
 - **468-point facial landmarks** - Detailed face mesh with eyes, eyebrows, nose, lips, and face contours
 - **Multi-face support** - Track up to 2+ faces simultaneously
-- **Real-time processing** - Optimized for live video streams (30+ FPS)
+- **Real-time processing** - Optimized for live video streams (benchmark not included)
 - **Modular design** - Easy to import and integrate into other projects
 - **Configurable tracking** - Adjustable detection and tracking confidence
 - **Full mesh visualization** - Tesselation rendering for complete face structure
@@ -38,8 +40,8 @@ mediapipe>=0.8.0
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/face-mesh-module.git
-cd face-mesh-module
+git clone https://github.com/paramdeepnijjer-blip/Face-Mesh-opencv.git
+cd Face-Mesh-opencv
 ```
 
 2. Install dependencies:
